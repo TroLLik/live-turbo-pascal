@@ -1,0 +1,7 @@
+modern/build/
+*.o
+*.ppu
+*.exe
+*.EXE
+*.TPU
+.DS_Store
